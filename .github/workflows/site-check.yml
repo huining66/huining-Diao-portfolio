@@ -52,6 +52,9 @@ jobs:
                 console.log(width,file,issues.length?'FAIL':'PASS');
               }
               await page.goto('http://localhost:8765/');
+              if(await page.locator('#certifications article').count()!==13)failures.push('credential count incorrect');
+              if(await page.locator('#certifications a').count()!==0)failures.push('unexpected credential links');
+              if(await page.locator('#academic-projects article').count()!==6)failures.push('academic project count incorrect');
               if(await page.locator('#featured article').count()!==3)failures.push('featured research count incorrect');
               if(await page.locator('#skill-evidence article').count()!==4)failures.push('skill evidence count incorrect');
               if(await page.locator('#journey details').count()!==6)failures.push('career milestones count incorrect');
