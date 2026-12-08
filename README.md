@@ -77,10 +77,27 @@ I created and maintain this portfolio. I used OpenAI Codex to help source and co
 
 ## Professional learning
 
-- LSEG Workspace Certification and LSEG Datastream Certification (December 2026)
-- CFI Financial Analysis and Modeling Professional Certificate (LinkedIn Learning)
-- CFI Corporate Finance Foundations Professional Certificate (LinkedIn Learning)
-- Yale University Financial Markets (with Honors), Coursera (December 2022)
+### Financial Markets & Research
+
+- [Bloomberg Market Concepts (BMC)](https://portal.bloombergforeducation.com/certificates/ueib63RKx6k8Pj3aYECEA22x) — Bloomberg, Dec 2026
+- [Bloomberg Finance Fundamentals](https://portal.bloombergforeducation.com/certificates/DqrroTEwauzUkqSoKGA2oKfc) — Bloomberg, Dec 2026
+- [Environmental Social Governance](https://portal.bloombergforeducation.com/certificates/RBXSv2wC6kPfxi3K4Nrdh9u2) — Bloomberg, Dec 2026
+- LSEG Workspace Certification — LSEG, Dec 2026
+- LSEG Datastream Certification — LSEG, Dec 2026
+- [Financial Markets (with Honors)](https://www.coursera.org/account/accomplishments/records/7Z58KKM48HWZ) — Yale University / Coursera, Dec 2022
+
+### Financial Modeling & Corporate Finance
+
+- CFI Financial Analysis and Modeling Professional Certificate — CFI / LinkedIn Learning, Dec 2026
+- CFI Corporate Finance Foundations Professional Certificate — CFI / LinkedIn Learning, Dec 2026
+- [Bloomberg Spreadsheet Analysis](https://portal.bloombergforeducation.com/certificates/aCqof99sBHGHEqQG3oX4xfkh) — Bloomberg, Dec 2026
+- [Discounted Cash Flow (DCF) Valuation Modeling](https://www.linkedin.com/learning/certificates/33df302dda5d533599d180edc2d341f465c6687ff0b0249e5dcf47eac390a888) — LinkedIn Learning, Dec 2026
+- [Corporate Finance Foundations](https://www.linkedin.com/learning/certificates/dddcf51f3f84524ab1961fa64c26efa130e05903dc6f160c8d8ed9f840bf706a) — LinkedIn Learning, Dec 2026
+
+### Data Science & Programming
+
+- [SQL (Advanced)](https://www.hackerrank.com/certificates/5d3f7fbdad26) — HackerRank, Nov 2026
+- [SQL (Intermediate)](https://www.hackerrank.com/certificates/081d91fe47d2) — HackerRank, Nov 2026
 
 ## Technical toolkit
 
