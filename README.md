@@ -65,6 +65,40 @@ I created and maintain this portfolio. I used OpenAI Codex to help source and co
 | Data Science Intern | Financial data preparation, workflow automation, data quality |
 | Financial Analyst Intern | Market research, company analysis, bond issuance support |
 
+## Selected graduate coursework (2026)
+
+- Credit card customer segmentation — Tepper; K-means and DBSCAN, 10,127 customers.
+- H&M predictive analytics — Tepper; team segmentation and repurchase modeling.
+- Smart pet feeder — School of Computer Science; exploratory HCI evaluation.
+- MaziMeal — Heinz; sponsored capstone, project management and evaluation.
+- Duolingo — corporate strategy and competitive analysis.
+- Hershey — sustainable growth strategy.
+- Back Bay Battery — strategic simulation, $217.9M cumulative simulated profit.
+
+## Professional learning
+
+### Financial Markets & Research
+
+- Bloomberg Market Concepts (BMC) — Bloomberg · Dec 2026
+- Bloomberg Finance Fundamentals — Bloomberg · Dec 2026
+- Environmental Social Governance — Bloomberg · Dec 2026
+- LSEG Workspace Certification — LSEG · Dec 2026
+- LSEG Datastream Certification — LSEG · Dec 2026
+- Financial Markets (with Honors) — Yale University / Coursera · Dec 2022
+
+### Financial Modeling & Corporate Finance
+
+- CFI Financial Analysis and Modeling Professional Certificate — CFI / LinkedIn Learning · Dec 2026
+- CFI Corporate Finance Foundations Professional Certificate — CFI / LinkedIn Learning · Dec 2026
+- Bloomberg Spreadsheet Analysis — Bloomberg · Dec 2026
+- Discounted Cash Flow (DCF) Valuation Modeling — LinkedIn Learning · Dec 2026
+- Corporate Finance Foundations — LinkedIn Learning · Dec 2026
+
+### Data Science & Programming
+
+- SQL (Advanced) — HackerRank · Nov 2026
+- SQL (Intermediate) — HackerRank · Nov 2026
+
 ## Technical toolkit
 
 **Data:** SQL, Python, Excel, Power BI, Tableau  
